@@ -1,1 +1,5 @@
 target/
+
+# build output and local tool downloads
+target/
+*.zip
